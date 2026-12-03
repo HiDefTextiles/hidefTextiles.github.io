@@ -16,14 +16,14 @@ flowchart LR
 ::: {.repo}
 ## Sjonabok
 
-[github.com/sjonabok/Sjonabok](https://github.com/sjonabok/Sjonabok){.slod} · Python · GNU GPL v3.0
+[github.com/sjonabok/digitiser](https://github.com/sjonabok/digitiser){.slod} · Python · GNU GPL v3.0
 
 **Hvað:** Mynstur úr *Íslenskri sjónabók* sem fylki af núllum og einum í textaskrám, og kóðinn sem breytir `.eps` skrám í það form.
 
 **Notkun:**
 
 ```bash
-git clone https://github.com/sjonabok/Sjonabok.git
+git clone https://github.com/sjonabok/digitiser.git
 cd Sjonabok
 python3 convert_to_txt.py <path_to_eps_file> <path_to_txt_file>
 python3 convert_to_png.py <path_to_txt_file> <path_to_png_file>
@@ -110,5 +110,5 @@ latexmk -pdf main.tex && mv main.pdf NSN-report.pdf
 :::
 
 ::: {.hofundur}
-Elías Lúðvíksson og Snæfríður Ebba Ásgeirsdóttir. Kóði í [passAPI](https://github.com/HiDefTextiles/passAPI) [@repo-passapi], [passapnext](https://github.com/tungufoss/passapnext) [@repo-passapnext], [mynsturgerd](https://github.com/HiDefTextiles/mynsturgerd) [@repo-mynsturgerd] og [Sjonabok](https://github.com/sjonabok/Sjonabok) [@repo-sjonabok]. Skýrslan [@nsn2024] vísar á mynsturgerðina hjá `snaefi/mynsturgerd`, en hér er notuð `HiDefTextiles/mynsturgerd`.
+Elías Lúðvíksson og Snæfríður Ebba Ásgeirsdóttir. Kóði í [passAPI](https://github.com/HiDefTextiles/passAPI) [@repo-passapi], [passapnext](https://github.com/tungufoss/passapnext) [@repo-passapnext], [mynsturgerd](https://github.com/HiDefTextiles/mynsturgerd) [@repo-mynsturgerd] og [digitiser](https://github.com/sjonabok/digitiser) [@repo-sjonabok]. Skýrslan [@nsn2024] vísar á mynsturgerðina hjá `snaefi/mynsturgerd`, en hér er notuð `HiDefTextiles/mynsturgerd`.
 :::

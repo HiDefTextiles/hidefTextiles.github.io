@@ -2,7 +2,7 @@
 # with a timeline banner and a Denmark side panel.
 # Data: manuscripts.csv (project table, one row per book) and places.csv
 # (coordinates; one row per place a book is tied to, main place first).
-# Sources per row; see also https://github.com/sjonabok/Sjonabok/issues/15
+# Sources per row; see also https://github.com/sjonabok/digitiser/issues/15
 # Usage: LC_ALL=C.UTF-8 Rscript manuscript_map.R   -> manuscript_map.html
 library(readr)
 library(dplyr)
