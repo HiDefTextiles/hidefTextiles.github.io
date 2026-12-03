@@ -16,7 +16,7 @@ toc: false
 ::: {.topic-body}
 [Nýtt · Mynstursafnið]{.num}
 
-### [Skoðaðu öll 600 mynstrin](mynstursafn.qmd)
+### [Skoðaðu öll mynstrin og stafrófin](mynstursafn.qmd)
 Flettu í gegnum mynstrin, síaðu eftir gerð, samhverfu og handriti og stækkaðu hvert mynstur reit fyrir reit.
 
 [Opna mynstursafnið →](mynstursafn.qmd)
