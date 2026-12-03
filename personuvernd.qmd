@@ -23,9 +23,9 @@ Hann virkar eins og borðinn á hi.is og notar sama opna hugbúnað,
 
 Leturgerðin Jost er hýst á vefnum sjálfum, svo ekkert er sótt frá Google Fonts.
 
-Valið er geymt í þínum eigin vafra og gildir líka fyrir
-[Sjónabókarsafnið](https://hideftextiles.github.io/Sjonabok/) og
-[Sjónabókarstafrófið](https://hideftextiles.github.io/Sjonabok-stafrof/), sem eru á sama léni.
+Valið er geymt í þínum eigin vafra og gildir aðeins fyrir þennan vef.
+[Sjónabókarsafnið](https://sjonabok.github.io/) og
+[Sjónabókarstafrófið](https://sjonabok.github.io/stafrof/) eru á sjonabok.github.io og spyrja sérstaklega.
 Þú getur breytt því hvenær sem er með [Vafrakökur](#analytics-settings) neðst á síðunni.
 
 ::: {.heimild}
