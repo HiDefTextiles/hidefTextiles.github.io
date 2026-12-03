@@ -11,11 +11,11 @@ page-layout: article
 Mynstursafnið er vefur þar sem hægt er að skoða öll stafrænu mynstrin úr *Sjónabók* [@Sjonabok]. Mynstrin má sía eftir gerð (borði, rós, stakt mynstur), samhverfu og handriti. Smelltu á mynstur til að stækka það, sjá rúðunetið, prófa liti HÍ og sækja það sem `.txt` fylki eða PNG mynd. Safnið er á ensku svo það nýtist líka erlendum hönnuðum.
 :::
 
-[Opna mynstursafnið í nýjum glugga →](https://hideftextiles.github.io/Sjonabok/){.btn .btn-primary .mynstursafn-takki}
+[Opna mynstursafnið í nýjum glugga →](https://sjonabok.github.io/Sjonabok/){.btn .btn-primary .mynstursafn-takki}
 
 ::: {.mynstursafn}
 ```{=html}
-<iframe src="https://hideftextiles.github.io/Sjonabok/" title="Mynstursafn Sjónabókar (á ensku)" loading="lazy"></iframe>
+<iframe src="https://sjonabok.github.io/Sjonabok/" title="Mynstursafn Sjónabókar (á ensku)" loading="lazy"></iframe>
 ```
 :::
 
