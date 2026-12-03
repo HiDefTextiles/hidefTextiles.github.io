@@ -3,12 +3,12 @@ title: "Notaðu mynstrin"
 subtitle: "Sæktu mynstrin eða vinndu þau sjálf(ur)"
 ---
 
-Kóðinn og mynstrin eru í [sjonabok/Sjonabok](https://github.com/sjonabok/Sjonabok), undir GNU GPL v3.0 leyfi.
+Kóðinn og mynstrin eru í [sjonabok/digitiser](https://github.com/sjonabok/digitiser), undir GNU GPL v3.0 leyfi.
 
 **Viltu bara mynstrin?** Þau eru tilbúin sem textaskrár í möppunni `patterns/txt` í geymslunni.
 
 ```bash
-git clone https://github.com/sjonabok/Sjonabok.git
+git clone https://github.com/sjonabok/digitiser.git
 ```
 
 **Viltu vinna úr `.eps` skrám sjálf(ur)?** Pakkarnir sem þarf eru í `requirements.txt`.
@@ -37,5 +37,5 @@ make all
 - [Sjáðu mynstrin prjónuð](prjonad.qmd).
 
 ::: {.hofundur}
-Snæfríður Ebba Ásgeirsdóttir. Úr lokaskýrslu verkefnisins [@nsn2024]; skipanirnar eru úr README og Makefile í [Sjonabok](https://github.com/sjonabok/Sjonabok) [@repo-sjonabok].
+Snæfríður Ebba Ásgeirsdóttir. Úr lokaskýrslu verkefnisins [@nsn2024]; skipanirnar eru úr README og Makefile í [digitiser](https://github.com/sjonabok/digitiser) [@repo-sjonabok].
 :::
