@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../hugbunadur.html
 title: "Hugbúnaður"
 subtitle: "Allur kóði er opinn á GitHub"
 ---
@@ -29,7 +31,7 @@ python3 convert_to_txt.py <path_to_eps_file> <path_to_txt_file>
 python3 convert_to_png.py <path_to_txt_file> <path_to_png_file>
 ```
 
-Tilbúin mynstur eru í `patterns/txt`. Nánar: [Notaðu mynstrin](sjonabok/nota.qmd).
+Tilbúin mynstur eru í `patterns/txt`. Nánar: [Notaðu mynstrin](../sjonabok/nota.qmd).
 :::
 
 ::: {.repo}
@@ -46,7 +48,7 @@ Tilbúin mynstur eru í `patterns/txt`. Nánar: [Notaðu mynstrin](sjonabok/nota
 | `Write.py` | `write` |
 | `ProcessPatternsForMachine.py` | `separateColors`, `patternMatrixToJson` |
 
-**Notkun:** Dæmi eru í möppunni `examples/` (`ImageWithBorder.py` og `RagnheidurWithBackground.py`). Nánar: [Mynsturgerð](mynsturgerd/index.qmd).
+**Notkun:** Dæmi eru í möppunni `examples/` (`ImageWithBorder.py` og `RagnheidurWithBackground.py`). Nánar: [Mynsturgerð](../mynsturgerd/index.qmd).
 :::
 
 ::: {.repo}
@@ -65,7 +67,7 @@ npm install
 npm run dev
 ```
 
-Tölvan þarf að vera tengd Arduino með USB. Nánar: [Stýringin á tölvunni](prjonavel/styring.qmd).
+Tölvan þarf að vera tengd Arduino með USB. Nánar: [Stýringin á tölvunni](../prjonavel/styring.qmd).
 :::
 
 ::: {.repo}
@@ -75,7 +77,7 @@ Tölvan þarf að vera tengd Arduino með USB. Nánar: [Stýringin á tölvunni]
 
 **Hvað:** Opið vefviðmót sem tekur við textabeiðnum frá notendum. Það býr til mynd úr textanum með hjálp gervigreindar, staðlar bakgrunninn, breytir myndinni í mynsturfylki og vistar í gagnagrunni. Stýringin sækir mynstrin þaðan.
 
-![Vefviðmótið sem tekur við hugmyndum notenda að mynstrum.](img/passap-e6000/skjar-passapnext.webp){fig-alt="Vefsíða með reitum fyrir nafn og skilaboð og takkanum Senda" width=70%}
+![Vefviðmótið sem tekur við hugmyndum notenda að mynstrum.](../img/passap-e6000/skjar-passapnext.webp){fig-alt="Vefsíða með reitum fyrir nafn og skilaboð og takkanum Senda" width=70%}
 
 **Notkun:** Þessar breytur þurfa að vera í keyrsluumhverfinu:
 
@@ -92,7 +94,7 @@ cd passapnext
 npm run dev
 ```
 
-Opnaðu svo <http://localhost:3000> í vafra. Nánar: [Opið vefviðmót](prjonavel/vefvidmot.qmd).
+Opnaðu svo <http://localhost:3000> í vafra. Nánar: [Opið vefviðmót](../prjonavel/vefvidmot.qmd).
 :::
 
 ::: {.repo}

@@ -94,7 +94,7 @@ Reiknirit sem búa til prjónamynstur.
 :::
 
 [Lokaskýrsla (PDF)](../skjol/NSN-2024-lokaskyrsla.pdf){.btn .btn-primary}
-[Hvar er hver kafli skýrslunnar?](../heimildir.qmd#skýrslan-á-vefnum){.btn .btn-outline-primary}
+[Hvar er hver kafli skýrslunnar?](../meira/heimildir.qmd#skýrslan-á-vefnum){.btn .btn-outline-primary}
 
 <!-- instagram:start -->
 

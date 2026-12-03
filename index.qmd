@@ -109,22 +109,22 @@ Morgunblaðið fjallaði um verkefnið 2. júní 2024: [*Sjálfvirknivædd prjó
 
 ::: {.cards}
 ::: {.card-hi}
-#### [Hugbúnaður](hugbunadur.qmd)
+#### [Hugbúnaður](meira/hugbunadur.qmd)
 Allar opnu geymslurnar á GitHub og hvernig þú notar þær.
 :::
 
 ::: {.card-hi .teal}
-#### [Nám og fræði](nam.qmd)
+#### [Nám og fræði](meira/nam.qmd)
 Hvaða námsgreinar liggja að baki og hvar þú finnur námið.
 :::
 
 ::: {.card-hi .pink}
-#### [Orðalisti](ordalisti.qmd)
+#### [Orðalisti](meira/ordalisti.qmd)
 Nálastillir, einband, mynsturfylki og fleiri orð útskýrð.
 :::
 
 ::: {.card-hi .dashed}
-#### [Bæta við viðfangsefni](nytt-vidfangsefni.qmd)
+#### [Bæta við viðfangsefni](meira/nytt-vidfangsefni.qmd)
 Prjónavélin er bara byrjunin. Svona bætist nýtt textílverkefni við.
 :::
 :::

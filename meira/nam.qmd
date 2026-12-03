@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../nam.html
 title: "Nám og fræði"
 subtitle: "Viltu læra fræðin á bak við þetta?"
 ---
@@ -13,14 +15,14 @@ Verkefnið var unnið af nemendum úr þremur námsgreinum við tvo háskóla. H
 
 | Hluti verkefnisins | Fræðin sem koma við sögu | Námsgrein nemandans sem vann hlutann |
 |---|---|---|
-| [Prjónavélin: vélbúnaður](prjonavel/index.qmd) | Rafrásir, spennubreytar, örtölvur (Arduino, C++), mótorstýring, þrívíddarprentun | Vélaverkfræði við HÍ |
-| [Prjónavélin: hugbúnaður](prjonavel/styring.qmd) | Vefforritun (Node.js, Next.js), serial samskipti, gagnagrunnar | Vélaverkfræði við HÍ |
-| [Stafræn Sjónabók](sjonabok/index.qmd) | Myndgreining í Python, DFS til að aðskilja mynstur | Hagnýtt stærðfræði og tölvunarfræði við HÍ |
-| [Mynsturgerð](mynsturgerd/index.qmd) | Floyd-Steinberg reikniritið, *flood fill*, *Wave Function Collapse*, spunagreind | Hagnýtt stærðfræði og tölvunarfræði við HÍ |
-| [Prjón og hönnun](prjonavel/honnun.qmd) | Hönnunarhugsun (*Design Thinking*), prjón, áferð, sjálfbær hönnun | Fatahönnun við LHÍ |
-| [Skipulag verkefnisins](verkefnid/sumarid.qmd) | Verkefnastjórnun, daglegt stand-up | Leitt af lektor í iðnaðarverkfræði við HÍ |
+| [Prjónavélin: vélbúnaður](../prjonavel/index.qmd) | Rafrásir, spennubreytar, örtölvur (Arduino, C++), mótorstýring, þrívíddarprentun | Vélaverkfræði við HÍ |
+| [Prjónavélin: hugbúnaður](../prjonavel/styring.qmd) | Vefforritun (Node.js, Next.js), serial samskipti, gagnagrunnar | Vélaverkfræði við HÍ |
+| [Stafræn Sjónabók](../sjonabok/index.qmd) | Myndgreining í Python, DFS til að aðskilja mynstur | Hagnýtt stærðfræði og tölvunarfræði við HÍ |
+| [Mynsturgerð](../mynsturgerd/index.qmd) | Floyd-Steinberg reikniritið, *flood fill*, *Wave Function Collapse*, spunagreind | Hagnýtt stærðfræði og tölvunarfræði við HÍ |
+| [Prjón og hönnun](../prjonavel/honnun.qmd) | Hönnunarhugsun (*Design Thinking*), prjón, áferð, sjálfbær hönnun | Fatahönnun við LHÍ |
+| [Skipulag verkefnisins](../verkefnid/sumarid.qmd) | Verkefnastjórnun, daglegt stand-up | Leitt af lektor í iðnaðarverkfræði við HÍ |
 
-Leiðbeinendur komu úr frumgerðarsmiðju HÍ, tölvunarfræði, iðnaðarverkfræði og rafmagns- og tölvunarverkfræðideild við HÍ, og úr fatahönnun við LHÍ. Sjá [Fólkið og samstarfið](verkefnid/teymi.qmd).
+Leiðbeinendur komu úr frumgerðarsmiðju HÍ, tölvunarfræði, iðnaðarverkfræði og rafmagns- og tölvunarverkfræðideild við HÍ, og úr fatahönnun við LHÍ. Sjá [Fólkið og samstarfið](../verkefnid/teymi.qmd).
 
 ## Hvar finn ég námið?
 

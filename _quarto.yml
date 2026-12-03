@@ -3,7 +3,8 @@ project:
   output-dir: _site
   pre-render: sh scripts/sync-assets.sh
   render:
-    - "*.qmd"
+    - "index.qmd"
+    - "meira/*.qmd"
     - "prjonavel/*.qmd"
     - "sjonabok/*.qmd"
     - "mynsturgerd/*.qmd"
@@ -27,8 +28,8 @@ language:
   section-title-references: "Heimildir"
   repo-action-links-edit: "Breyta síðunni"
   repo-action-links-issue: "Senda ábendingu"
-bibliography: heimildir.bib
-csl: apa.csl
+bibliography: bib/heimildir.bib
+csl: bib/apa.csl
 link-citations: true
 
 website:
@@ -56,25 +57,25 @@ website:
       - text: "Meira"
         menu:
           - text: "Hugbúnaður"
-            href: hugbunadur.qmd
+            href: meira/hugbunadur.qmd
           - text: "Nám og fræði"
-            href: nam.qmd
+            href: meira/nam.qmd
           - text: "Orðalisti"
-            href: ordalisti.qmd
+            href: meira/ordalisti.qmd
           - text: "Heimildir"
-            href: heimildir.qmd
+            href: meira/heimildir.qmd
           - text: "---"
           - text: "Um HiDef textíl"
-            href: um.qmd
+            href: meira/um.qmd
           - text: "Hafa samband"
-            href: samband.qmd
+            href: meira/samband.qmd
           - text: "Bæta við viðfangsefni"
-            href: nytt-vidfangsefni.qmd
+            href: meira/nytt-vidfangsefni.qmd
     right:
       # Replaced by the EU translator (WEB-T) when it is configured,
       # see _includes/eu-translator.html
       - text: "Translate"
-        href: thyding.qmd
+        href: meira/thyding.qmd
         icon: translate
     tools:
       - icon: github
@@ -143,21 +144,21 @@ website:
       style: docked
       background: light
       contents:
-        - hugbunadur.qmd
-        - nam.qmd
-        - ordalisti.qmd
-        - heimildir.qmd
-        - um.qmd
-        - samband.qmd
-        - nytt-vidfangsefni.qmd
-        - personuvernd.qmd
+        - meira/hugbunadur.qmd
+        - meira/nam.qmd
+        - meira/ordalisti.qmd
+        - meira/heimildir.qmd
+        - meira/um.qmd
+        - meira/samband.qmd
+        - meira/nytt-vidfangsefni.qmd
+        - meira/personuvernd.qmd
   page-footer:
     left: "© 2026 [Helga Ingimundardóttir](https://hi.is/starfsfolk/helgaingim) · Háskóli Íslands"
     right:
       - text: "Heimildir"
-        href: heimildir.qmd
+        href: meira/heimildir.qmd
       - text: "Persónuvernd"
-        href: personuvernd.qmd
+        href: meira/personuvernd.qmd
       - text: "Vafrakökur"
         href: "#analytics-settings"
       - icon: instagram
@@ -190,7 +191,7 @@ format:
       # Sjá consent/consent.js og filters/consent-embeds.lua.
       - text: |
           <meta name="ga-measurement-id" content="GTM-5XPW89B4" data-langs="is"
-            data-services="youtube" data-privacy-href="/personuvernd.html">
+            data-services="youtube" data-privacy-href="/meira/personuvernd.html">
       - file: _includes/consent.html
     include-after-body:
       - _includes/eu-translator.html

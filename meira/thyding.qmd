@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../thyding.html
 title: "Translation"
 subtitle: "Þýðing · Übersetzung · Traduction"
 toc: false

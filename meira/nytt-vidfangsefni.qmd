@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../nytt-vidfangsefni.html
 title: "Bæta við viðfangsefni"
 subtitle: "Svona bætist nýtt textílverkefni við vefinn"
 ---
@@ -45,9 +47,9 @@ Vefurinn er gerður fyrir mörg textílverkefni. Prjónavélin, Sjónabók og my
 
 5. **Skrifaðu kaflana** eftir sniðmátinu hér að neðan.
 
-6. **Skráðu heimildir** í `heimildir.bib` og vísaðu í þær á hverri síðu.
+6. **Skráðu heimildir** í `bib/heimildir.bib` og vísaðu í þær á hverri síðu.
 
-7. **Bættu viðfangsefninu við valmyndirnar** í `_quarto.yml` (`navbar` og nýtt `sidebar`) og korti á [forsíðuna](index.qmd).
+7. **Bættu viðfangsefninu við valmyndirnar** í `_quarto.yml` (`navbar` og nýtt `sidebar`) og korti á [forsíðuna](../index.qmd).
 
 8. **Skoðaðu vefinn** á eigin tölvu og sendu inn breytinguna.
 

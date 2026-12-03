@@ -25,20 +25,24 @@ Requires Quarto 1.5+. ImageMagick is optional (photos are resized when it is ins
 | Path | Purpose |
 |---|---|
 | `_quarto.yml` | Site config, navigation |
-| `index.qmd`, `um.qmd`, `samband.qmd`, `hugbunadur.qmd`, `nam.qmd`, `ordalisti.qmd`, `heimildir.qmd` | Top-level pages |
+| `index.qmd` | Front page (the only page at the root) |
 | `prjonavel/`, `sjonabok/`, `mynsturgerd/` | Topics, each with a landing page and book-like chapters |
 | `verkefnid/` | The NSN 2024 project story (all report chapters) |
-| `heimildir.bib` | Bibliography; every page cites its source |
+| `meira/` | General pages from the "Meira" menu: hugbúnaður, nám, orðalisti, heimildir, um, samband, nýtt viðfangsefni, persónuvernd, þýðing. Each keeps a redirect from its old root URL (`aliases:`) |
+| `bib/` | `heimildir.bib` (every page cites its source) and the APA style `apa.csl` |
+| `img/` | Site images (WebP). `img/hi/` and `styles/` are also copied by the Sjónabók gallery (`sjonabok/sjonabok.github.io`, `scripts/sync-theme.sh`), so keep those paths |
+| `styles/` | `hi-site.scss`, `hi-watermark.css` (from quarto-hi), `hidef.scss` and the self-hosted Jost font |
+| `consent/` | Cookie consent (Klaro!), same files as in the Sjónabók repos |
+| `_includes/` | HTML added to every page: consent, EU translator, topic-to-topic navigation |
+| `filters/` | Lua filters: lazy images, YouTube embeds wait for consent |
+| `scripts/` | `sync-assets.sh` (report images and PDF), `compress-images.sh`, `instagram.py` |
 | `NSN-2024/` | Submodule: the report the Passap pages are based on |
-| `scripts/sync-assets.sh` | Copies the approved report images and PDF into the site |
-| `styles/` | `hi-site.scss`, `hi-watermark.css` (from quarto-hi) and `hidef.scss` |
-| `_includes/eu-translator.html` | EU WEB-T translator for the header (needs Hub URL and Client-ID) |
 
 ## Content rules
 
 - Nothing is invented. All content comes from the project reports and repositories.
 - Every page ends with a `.hofundur` ("Unnið af") box naming the student who did the work and the report section or repository it is based on. General pages use a `.heimild` box instead.
-- New topics follow `nytt-vidfangsefni.qmd`.
+- New topics follow `meira/nytt-vidfangsefni.qmd`.
 
 ## Deploy
 
