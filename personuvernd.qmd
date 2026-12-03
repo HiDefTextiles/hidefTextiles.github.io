@@ -25,8 +25,8 @@ Leturgerðin Jost er hýst á vefnum sjálfum, svo ekkert er sótt frá Google F
 
 Valið er geymt í þínum eigin vafra og gildir fyrir þennan vef. Þú getur breytt því hvenær sem er
 með [Vafrakökur](#analytics-settings) neðst á síðunni.
-[Sjónabókarsafnið](https://sjonabok.github.io/Sjonabok/) og
-[Sjónabókarstafrófið](https://sjonabok.github.io/Sjonabok-stafrof/) eru á öðru léni
+[Sjónabókarsafnið](https://sjonabok.github.io/) og
+[Sjónabókarstafrófið](https://sjonabok.github.io/stafrof/) eru á öðru léni
 (sjonabok.github.io) og spyrja því sjálf. Allir vefirnir senda í sömu Google Analytics mælingu,
 svo heimsókn sem fer á milli þeirra telst ein heimsókn ef hún er leyfð á báðum.
 

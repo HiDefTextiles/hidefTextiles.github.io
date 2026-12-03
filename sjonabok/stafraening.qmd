@@ -42,5 +42,5 @@ Textaskrárnar er einfalt að hlaða inn í fylki til að nota síðar. `.png` s
 Næst: [notaðu mynstrin](nota.qmd).
 
 ::: {.hofundur}
-Snæfríður Ebba Ásgeirsdóttir. Úr lokaskýrslu verkefnisins [@nsn2024]; kóði í [Sjonabok](https://github.com/HiDefTextiles/Sjonabok) [@repo-sjonabok].
+Snæfríður Ebba Ásgeirsdóttir. Úr lokaskýrslu verkefnisins [@nsn2024]; kóði í [Sjonabok](https://github.com/sjonabok/Sjonabok) [@repo-sjonabok].
 :::
