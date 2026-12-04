@@ -3,12 +3,14 @@ project:
   output-dir: _site
   pre-render: sh scripts/sync-assets.sh
   render:
-    - "*.qmd"
+    - "index.qmd"
+    - "meira/*.qmd"
     - "prjonavel/*.qmd"
     - "sjonabok/*.qmd"
     - "mynsturgerd/*.qmd"
     - "verkefnid/*.qmd"
   resources:
+    - styles/jost/**
     # Referenced from CSS (mask-image), which Quarto does not scan
     - img/hi/hi_logo.svg
     - img/instagram/**
@@ -16,16 +18,18 @@ project:
     - skjol/NSN-2024-lokaskyrsla-undirritud.pdf
     # Self-contained leaflet map (built with make handritakort)
     - sjonabok/kort/manuscript_map.html
+    # Cookie consent (Klaro!), loaded by _includes/consent.html
+    - consent/**
 
 lang: is
 language:
-  search-box-placeholder: "Leita"
+  search-text-placeholder: "Leita"
   toc-title-document: "Á þessari síðu"
   section-title-references: "Heimildir"
   repo-action-links-edit: "Breyta síðunni"
   repo-action-links-issue: "Senda ábendingu"
-bibliography: heimildir.bib
-csl: apa.csl
+bibliography: bib/heimildir.bib
+csl: bib/apa.csl
 link-citations: true
 
 website:
@@ -35,48 +39,57 @@ website:
   repo-url: https://github.com/HiDefTextiles/hidefTextiles.github.io
   repo-actions: [edit, issue]
   favicon: img/hi/favicon.svg
-  search: true
+  search:
+    location: navbar
+    type: textbox
   page-navigation: true
   navbar:
     logo: img/hi/hi_named_logo-is.svg
     logo-alt: "Háskóli Íslands"
     background: primary
     left:
-      - text: "Prjónavélin"
+      - text: "Verkefnið"
+        href: verkefnid/index.qmd
+      - text: "Prjónavél"
         href: prjonavel/index.qmd
       - text: "Sjónabók"
         href: sjonabok/index.qmd
       - text: "Mynsturgerð"
         href: mynsturgerd/index.qmd
-      - text: "Verkefnið"
-        href: verkefnid/index.qmd
       - text: "Meira"
         menu:
           - text: "Hugbúnaður"
-            href: hugbunadur.qmd
+            href: meira/hugbunadur.qmd
           - text: "Nám og fræði"
-            href: nam.qmd
+            href: meira/nam.qmd
           - text: "Orðalisti"
-            href: ordalisti.qmd
+            href: meira/ordalisti.qmd
           - text: "Heimildir"
-            href: heimildir.qmd
+            href: meira/heimildir.qmd
           - text: "---"
           - text: "Um HiDef textíl"
-            href: um.qmd
+            href: meira/um.qmd
           - text: "Hafa samband"
-            href: samband.qmd
+            href: meira/samband.qmd
           - text: "Bæta við viðfangsefni"
-            href: nytt-vidfangsefni.qmd
+            href: meira/nytt-vidfangsefni.qmd
     right:
       # Replaced by the EU translator (WEB-T) when it is configured,
       # see _includes/eu-translator.html
       - text: "Translate"
-        href: thyding.qmd
+        href: meira/thyding.qmd
         icon: translate
-    tools:
-      - icon: github
-        href: https://github.com/HiDefTextiles
-        aria-label: GitHub
+      # Same sites menu as on the Sjónabók sites (chrome/sites-menu.yml),
+      # in Icelandic here
+      - text: "Vefir"
+        menu:
+          - text: "HiDef textíll"
+            href: https://hideftextiles.github.io/
+          - text: "---"
+          - text: "Sjónabók: mynstursafn (EN)"
+            href: https://sjonabok.github.io/
+          - text: "Sjónabókarstafróf (EN)"
+            href: https://sjonabok.github.io/stafrof/
   sidebar:
     - id: prjonavel
       title: "Prjónavélin"
@@ -140,18 +153,25 @@ website:
       style: docked
       background: light
       contents:
-        - hugbunadur.qmd
-        - nam.qmd
-        - ordalisti.qmd
-        - heimildir.qmd
-        - um.qmd
-        - samband.qmd
-        - nytt-vidfangsefni.qmd
+        - meira/hugbunadur.qmd
+        - meira/nam.qmd
+        - meira/ordalisti.qmd
+        - meira/heimildir.qmd
+        - meira/um.qmd
+        - meira/samband.qmd
+        - meira/nytt-vidfangsefni.qmd
+        - meira/personuvernd.qmd
   page-footer:
     left: "© 2026 [Helga Ingimundardóttir](https://hi.is/starfsfolk/helgaingim) · Háskóli Íslands"
     right:
       - text: "Heimildir"
-        href: heimildir.qmd
+        href: meira/heimildir.qmd
+      - text: "Senda ábendingu"
+        href: https://github.com/HiDefTextiles/hidefTextiles.github.io/issues/new
+      - text: "Persónuvernd"
+        href: meira/personuvernd.qmd
+      - text: "Vafrakökur"
+        href: "#analytics-settings"
       - icon: instagram
         href: https://www.instagram.com/hideftextiles/
         aria-label: Instagram
@@ -164,6 +184,7 @@ website:
 
 filters:
   - filters/lazy-images.lua
+  - filters/consent-embeds.lua
 
 format:
   html:
@@ -172,12 +193,17 @@ format:
       - styles/hi-site.scss
       - styles/hidef.scss
     css:
+      - styles/jost/jost.css
       - styles/hi-watermark.css
     include-in-header:
+      # Vafrakökur (Klaro!, eins og á hi.is) og Google Tag Manager gámurinn
+      # sem HiDef vefirnir deila. Ekkert er sent til Google Analytics og
+      # YouTube myndbönd hlaðast ekki fyrr en gestur samþykkir.
+      # Sjá consent/consent.js og filters/consent-embeds.lua.
       - text: |
-          <link rel="preconnect" href="https://fonts.googleapis.com">
-          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-          <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+          <meta name="ga-measurement-id" content="GTM-5XPW89B4" data-langs="is"
+            data-services="youtube" data-privacy-href="/meira/personuvernd.html">
+      - file: _includes/consent.html
     include-after-body:
       - _includes/eu-translator.html
       - _includes/page-nav.html

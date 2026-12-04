@@ -38,7 +38,7 @@ Mynstrin í *Sjónabók* [@Sjonabok] koma úr tíu handritum. Kortið sýnir hva
 
 ## Hversu vissar eru upplýsingarnar?
 
-Aðeins tvö handrit eru tengd stað þar sem þau voru gerð: Fjarðarhorn (5) og Skaftafell (6). Hin eru tengd stað þar sem eigandi bjó eða fjölskyldutengslum. Þrjú eru ekki á kortinu því ekki er vitað hvaða bæ er átt við: Öðrumgarður (2), Steinsstaðir (3) og Hóll (9). Handritið í Kaupmannahöfn er dagsett 1780 í skrá safnsins, en ekki er vitað hvaðan það kom. Í sprettiglugga hvers staðar á kortinu er vissan tilgreind og vísað í heimild. Opnar spurningar eru skráðar í [Sjonabok #15](https://github.com/HiDefTextiles/Sjonabok/issues/15).
+Aðeins tvö handrit eru tengd stað þar sem þau voru gerð: Fjarðarhorn (5) og Skaftafell (6). Hin eru tengd stað þar sem eigandi bjó eða fjölskyldutengslum. Þrjú eru ekki á kortinu því ekki er vitað hvaða bæ er átt við: Öðrumgarður (2), Steinsstaðir (3) og Hóll (9). Handritið í Kaupmannahöfn er dagsett 1780 í skrá safnsins, en ekki er vitað hvaðan það kom. Í sprettiglugga hvers staðar á kortinu er vissan tilgreind og vísað í heimild. Opnar spurningar eru skráðar í [digitiser #15](https://github.com/sjonabok/digitiser/issues/15).
 
 ::: {.heimild}
 Upplýsingar um handritin eru úr Sarpi, safnaskrá Þjóðminjasafns Íslands, og skrá Nationalmuseet. Hnit eru úr OpenStreetMap og GeoNames. Kortið er gert í R með leaflet; gögn og kóði eru í `sjonabok/kort/` (`make handritakort`).

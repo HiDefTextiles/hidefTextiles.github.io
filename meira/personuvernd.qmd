@@ -1,0 +1,37 @@
+---
+aliases:
+  - ../personuvernd.html
+title: "Persónuvernd"
+---
+
+Vefurinn HiDef textíll er kyrrstæður vefur á GitHub Pages. Hann er án innskráningar og geymir ekkert
+um þig á netþjóni.
+
+## Vafrakökur og ytri þjónustur
+
+Þegar þú kemur fyrst á vefinn birtist borði þar sem þú velur hvaða ytri þjónustur vefurinn má nota.
+Hann virkar eins og borðinn á hi.is og notar sama opna hugbúnað,
+[Klaro!](https://github.com/KIProtect/klaro). Þær eru allar í einum flokki:
+
+- **Vefmælingar** (óvirkar þar til þú leyfir þær):
+  - [Google Analytics](https://policies.google.com/technologies/partner-sites), sett upp í gegnum
+    Google Tag Manager, telur heimsóknir og sýnir hvaða síður eru lesnar. Fram að samþykki er ekkert
+    sent til Google Analytics og engar `_ga` vafrakökur settar. Eftir samþykki skráir það hvaða
+    síður þú opnar, tegund vafra og staðsetningu í grófum dráttum (land eða borg). Google
+    Analytics 4 geymir ekki IP-tölur og slökkt er á auglýsingaeiginleikum.
+  - **YouTube**: myndbönd á vefnum eru felld inn frá `youtube-nocookie.com`. Þau hlaðast ekki fyrr
+    en þú leyfir YouTube, annaðhvort í borðanum eða með því að smella á **Já** eða **Alltaf** þar sem
+    myndbandið á að vera.
+
+Leturgerðin Jost er hýst á vefnum sjálfum, svo ekkert er sótt frá Google Fonts.
+
+Valið er geymt í þínum eigin vafra og gildir fyrir þennan vef. Þú getur breytt því hvenær sem er
+með [Vafrakökur](#analytics-settings) neðst á síðunni.
+[Sjónabókarsafnið](https://sjonabok.github.io/) og
+[Sjónabókarstafrófið](https://sjonabok.github.io/stafrof/) eru á öðru léni
+(sjonabok.github.io) og spyrja því sjálf. Allir vefirnir senda í sömu Google Analytics mælingu,
+svo heimsókn sem fer á milli þeirra telst ein heimsókn ef hún er leyfð á báðum.
+
+::: {.heimild}
+Fyrirspurnir um gögnin sendist á HiDef textíl, Háskóla Íslands, sjá [Hafa samband](samband.qmd).
+:::

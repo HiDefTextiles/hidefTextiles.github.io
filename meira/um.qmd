@@ -1,10 +1,12 @@
 ---
+aliases:
+  - ../um.html
 title: "Um HiDef textíl"
 ---
 
 **HiDef textíll** er rannsóknarverkefni við **Háskóla Íslands**, leitt af **Helgu Ingimundardóttur**, lektor í iðnaðarverkfræði. Verkefnið sameinar textíl, tækni og rannsóknahugbúnað við íslenskan menningararf og sjálfbærni, með áherslu á nýsköpun, miðlun og þátttöku almennings.
 
-![](img/hi/hi_named_logo-is.svg){fig-alt="Merki Háskóla Íslands" width=260}
+![](../img/hi/hi_named_logo-is.svg){fig-alt="Merki Háskóla Íslands" width=260}
 
 ## Markmið
 
@@ -16,17 +18,17 @@ title: "Um HiDef textíl"
 
 Vefurinn skiptist í **viðfangsefni**. Hvert viðfangsefni er sjálfstætt verkefni með eigin forsíðu og köflum sem lesa má eins og bók, en þau tengjast innbyrðis:
 
-- [Prjónavélin](prjonavel/index.qmd): handbók um að snjallvæða *Passap E6000*.
-- [Stafræn Sjónabók](sjonabok/index.qmd): opin íslensk mynstur.
-- [Mynsturgerð](mynsturgerd/index.qmd): reiknirit sem búa til prjónamynstur.
+- [Prjónavélin](../prjonavel/index.qmd): handbók um að snjallvæða *Passap E6000*.
+- [Stafræn Sjónabók](../sjonabok/index.qmd): opin íslensk mynstur.
+- [Mynsturgerð](../mynsturgerd/index.qmd): reiknirit sem búa til prjónamynstur.
 
-Hugmyndin er handbók sem aðrir geta fylgt til að endurgera það sem hér var gert. Allt efni er sótt í skýrslur og kóða verkefnanna og hver síða segir hvaðan efnið kemur. Fyrsta efnið kemur úr [verkefni](verkefnid/index.qmd) sem nemendur unnu sumarið 2024 með styrk frá Nýsköpunarsjóði námsmanna. Fleiri viðfangsefni bætast við með [sama sniði](nytt-vidfangsefni.qmd).
+Hugmyndin er handbók sem aðrir geta fylgt til að endurgera það sem hér var gert. Allt efni er sótt í skýrslur og kóða verkefnanna og hver síða segir hvaðan efnið kemur. Fyrsta efnið kemur úr [verkefni](../verkefnid/index.qmd) sem nemendur unnu sumarið 2024 með styrk frá Nýsköpunarsjóði námsmanna. Fleiri viðfangsefni bætast við með [sama sniði](nytt-vidfangsefni.qmd).
 
 ## Fólkið
 
 **Verkefnisstjóri og ábyrgðaraðili:** [Helga Ingimundardóttir](https://hi.is/starfsfolk/helgaingim), lektor í iðnaðarverkfræði við Háskóla Íslands.
 
-Nemendur og kennarar hvers verkefnis eru taldir upp á síðu verkefnisins, sjá [Fólkið og samstarfið](verkefnid/teymi.qmd).
+Nemendur og kennarar hvers verkefnis eru taldir upp á síðu verkefnisins, sjá [Fólkið og samstarfið](../verkefnid/teymi.qmd).
 
 ## Samstarfsaðilar
 
