@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../personuvernd.html
 title: "Persónuvernd"
 ---
 

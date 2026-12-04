@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ../samband.html
 title: "Hafa samband"
 toc: false
 ---

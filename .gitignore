@@ -6,9 +6,6 @@ __pycache__/
 .venv/
 venv/
 
-# Old Zensical build output
-/site/
-
 # OS
 .DS_Store
 Thumbs.db

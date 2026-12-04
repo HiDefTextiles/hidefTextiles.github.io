@@ -62,7 +62,7 @@ Verkefnið hefur leyfi frá Heimilisiðnaðarfélaginu og Þjóðminjasafni Ísl
 Sem rannsóknarverkefni á vegum Háskóla Íslands á allt efni og niðurstöður verkefnisins að vera aðgengilegt á heimasíðu verkefnisins. Þar eiga bæði kennsluefni og hugbúnaðarlausnir að vera tiltækar almenningi til frjálsrar notkunar og þróunar, og markmiðið er að efla opið samfélag og samstarf í kringum lausnir verkefnisins.
 
 ::: {.callout-note title="Um heimasíðuna"}
-Í skýrslunni er nefnt lénið `textill.hi.is` og tekið fram að vefurinn hafi þá ekki verið tilbúinn. Kóðinn er á [GitHub](../hugbunadur.qmd).
+Í skýrslunni er nefnt lénið `textill.hi.is` og tekið fram að vefurinn hafi þá ekki verið tilbúinn. Kóðinn er á [GitHub](../meira/hugbunadur.qmd).
 :::
 
 ::: {.hofundur}
