@@ -335,10 +335,25 @@ table {
   border-color: rgba($hi-white, 0.4) !important;
   color: $hi-white !important;
 }
+// Search box in the navbar (search: type: textbox): outlined, on the blue bar
+.navbar #quarto-search {
+  .aa-Form {
+    background: transparent;
+    border: 1px solid rgba($hi-white, 0.4);
+    border-radius: 4px;
+    &:focus-within { border-color: $hi-teal; box-shadow: none; }
+  }
+  .aa-Input { color: $hi-white; }
+  .aa-Input::placeholder { color: rgba($hi-white, 0.75); }
+  .aa-SubmitIcon, .aa-ClearIcon { color: rgba($hi-white, 0.75); fill: currentColor; }
+}
 // ── Repo-actions: hide everywhere except margin sidebar ───────────────────────
 #quarto-document-content .quarto-other-links,
 .nav-footer .quarto-other-links,
-.page-navigation .quarto-other-links { display: none !important; }
+.page-navigation .quarto-other-links,
+// on pages without a table of contents Quarto puts them in the footer centre;
+// "Report an issue" is a footer link instead
+.nav-footer .toc-actions { display: none !important; }
 // ── Margin sidebar — repo-actions pinned to bottom ────────────────────────────
 #quarto-margin-sidebar {
   display: flex !important;
