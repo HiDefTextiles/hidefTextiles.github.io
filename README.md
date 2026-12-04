@@ -30,9 +30,10 @@ Requires Quarto 1.5+. ImageMagick is optional (photos are resized when it is ins
 | `verkefnid/` | The NSN 2024 project story (all report chapters) |
 | `meira/` | General pages from the "Meira" menu: hugbúnaður, nám, orðalisti, heimildir, um, samband, nýtt viðfangsefni, persónuvernd, þýðing. Each keeps a redirect from its old root URL (`aliases:`) |
 | `bib/` | `heimildir.bib` (every page cites its source) and the APA style `apa.csl` |
-| `img/` | Site images (WebP). `img/hi/` and `styles/` are also copied by the Sjónabók gallery (`sjonabok/sjonabok.github.io`, `scripts/sync-theme.sh`), so keep those paths |
+| `img/` | Site images (WebP). `img/hi/` and `styles/` are also copied by the Sjónabók sites (`chrome/sync-chrome.sh`), so keep those paths |
 | `styles/` | `hi-site.scss`, `hi-watermark.css` (from quarto-hi), `hidef.scss` and the self-hosted Jost font |
-| `consent/` | Cookie consent (Klaro!), same files as in the Sjónabók repos |
+| `consent/` | Cookie consent (Klaro!). The Sjónabók sites copy it with `chrome/sync-chrome.sh`, so keep the path |
+| `chrome/` | Shared Sites menu and `sync-chrome.sh` for the Sjónabók sites |
 | `_includes/` | HTML added to every page: consent, EU translator, topic-to-topic navigation |
 | `filters/` | Lua filters: lazy images, YouTube embeds wait for consent |
 | `scripts/` | `sync-assets.sh` (report images and PDF), `compress-images.sh`, `instagram.py` |

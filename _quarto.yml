@@ -23,7 +23,7 @@ project:
 
 lang: is
 language:
-  search-box-placeholder: "Leita"
+  search-text-placeholder: "Leita"
   toc-title-document: "Á þessari síðu"
   section-title-references: "Heimildir"
   repo-action-links-edit: "Breyta síðunni"
@@ -39,21 +39,23 @@ website:
   repo-url: https://github.com/HiDefTextiles/hidefTextiles.github.io
   repo-actions: [edit, issue]
   favicon: img/hi/favicon.svg
-  search: true
+  search:
+    location: navbar
+    type: textbox
   page-navigation: true
   navbar:
     logo: img/hi/hi_named_logo-is.svg
     logo-alt: "Háskóli Íslands"
     background: primary
     left:
-      - text: "Prjónavélin"
+      - text: "Verkefnið"
+        href: verkefnid/index.qmd
+      - text: "Prjónavél"
         href: prjonavel/index.qmd
       - text: "Sjónabók"
         href: sjonabok/index.qmd
       - text: "Mynsturgerð"
         href: mynsturgerd/index.qmd
-      - text: "Verkefnið"
-        href: verkefnid/index.qmd
       - text: "Meira"
         menu:
           - text: "Hugbúnaður"
@@ -77,10 +79,17 @@ website:
       - text: "Translate"
         href: meira/thyding.qmd
         icon: translate
-    tools:
-      - icon: github
-        href: https://github.com/HiDefTextiles
-        aria-label: GitHub
+      # Same sites menu as on the Sjónabók sites (chrome/sites-menu.yml),
+      # in Icelandic here
+      - text: "Vefir"
+        menu:
+          - text: "HiDef textíll"
+            href: https://hideftextiles.github.io/
+          - text: "---"
+          - text: "Sjónabók: mynstursafn (EN)"
+            href: https://sjonabok.github.io/
+          - text: "Sjónabókarstafróf (EN)"
+            href: https://sjonabok.github.io/stafrof/
   sidebar:
     - id: prjonavel
       title: "Prjónavélin"
@@ -157,6 +166,8 @@ website:
     right:
       - text: "Heimildir"
         href: meira/heimildir.qmd
+      - text: "Senda ábendingu"
+        href: https://github.com/HiDefTextiles/hidefTextiles.github.io/issues/new
       - text: "Persónuvernd"
         href: meira/personuvernd.qmd
       - text: "Vafrakökur"

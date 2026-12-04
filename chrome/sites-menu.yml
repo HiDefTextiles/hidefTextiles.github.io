@@ -1,0 +1,20 @@
+# Shared "Sites" menu for the Sjónabók sites (English). Each site copies this
+# file to _sites.yml with chrome/sync-chrome.sh and lists it under
+# metadata-files in _quarto.yml, so the menu is the same everywhere.
+# The main site has the same menu in Icelandic ("Vefir") in its _quarto.yml.
+# Pattern trails is left out until the article is ready (Helga, 2026-12-04).
+website:
+  search:
+    location: navbar
+    type: textbox
+  navbar:
+    right:
+      - text: "Sites"
+        menu:
+          - text: "Sjónabók gallery"
+            href: https://sjonabok.github.io/
+          - text: "Sjónabókarstafróf (fonts)"
+            href: https://sjonabok.github.io/stafrof/
+          - text: "---"
+          - text: "HiDef textíll (main site, Icelandic)"
+            href: https://hideftextiles.github.io/
