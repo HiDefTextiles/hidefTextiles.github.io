@@ -23,6 +23,11 @@
   --notice-max-width: 34em;
   --box-shadow-color: rgba(0, 0, 0, 0.25);
 }
+/* Above Quarto's fixed navbar and the gallery's fixed footer (z-index 1030)
+   and Bootstrap modals (1055); klaro.css alone uses 999/1000, which put the
+   notice behind the footer. */
+.klaro .cookie-notice:not(.cookie-modal-notice),
+.klaro .cookie-modal { z-index: 1070; }
 .hidef-klaro .cookie-notice:not(.cookie-modal-notice),
 .hidef-klaro .cookie-modal .cm-modal.cm-klaro {
   border-top: 6px solid #10099F;
