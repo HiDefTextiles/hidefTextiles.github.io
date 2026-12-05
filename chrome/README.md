@@ -15,6 +15,11 @@ Shared, copied as is:
 - `chrome/sites-menu.yml`: the Sites menu and search box, merged into each
   Sjónabók site's `_quarto.yml` through `metadata-files: [_sites.yml]`.
   The Icelandic copy ("Vefir") is in this site's `_quarto.yml`; keep both in step.
+- `chrome/machine-translate.html`: points the Translate menu's Google Translate
+  links at the page being read (source language = the page's `lang`). Copied to
+  `machine-translate.html` and listed under `include-after-body`. The Sjónabók
+  menu (from English, with Íslenska) is in `sites-menu.yml`; this site's menu
+  (from Icelandic, with English) is in its `_quarto.yml`.
 
 Per site, in its own `_quarto.yml` (same pattern everywhere):
 

@@ -1,4 +1,4 @@
-# Shared "Sites" menu for the Sjónabók sites (English). Each site copies this
+# Shared Translate and "Sites" menus for the Sjónabók sites (English). Each site copies this
 # file to _sites.yml with chrome/sync-chrome.sh and lists it under
 # metadata-files in _quarto.yml, so the menu is the same everywhere.
 # The main site has the same menu in Icelandic ("Vefir") in its _quarto.yml.
@@ -9,6 +9,32 @@ website:
     type: textbox
   navbar:
     right:
+      # Machine translation from English through Google Translate's page
+      # proxy. The links point at the gallery's front page; machine-translate.html
+      # (from chrome/machine-translate.html) points them at the page being read.
+      # Nothing is loaded from Google until a language is picked.
+      # Same languages as the main site's menu, with Íslenska instead of English.
+      - text: "Translate"
+        icon: translate
+        menu:
+          - text: "Dansk"
+            href: "https://sjonabok-github-io.translate.goog/?_x_tr_sl=en&_x_tr_tl=da&_x_tr_hl=da"
+          - text: "Deutsch"
+            href: "https://sjonabok-github-io.translate.goog/?_x_tr_sl=en&_x_tr_tl=de&_x_tr_hl=de"
+          - text: "Español"
+            href: "https://sjonabok-github-io.translate.goog/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es"
+          - text: "Français"
+            href: "https://sjonabok-github-io.translate.goog/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr"
+          - text: "Íslenska"
+            href: "https://sjonabok-github-io.translate.goog/?_x_tr_sl=en&_x_tr_tl=is&_x_tr_hl=is"
+          - text: "Italiano"
+            href: "https://sjonabok-github-io.translate.goog/?_x_tr_sl=en&_x_tr_tl=it&_x_tr_hl=it"
+          - text: "Norsk"
+            href: "https://sjonabok-github-io.translate.goog/?_x_tr_sl=en&_x_tr_tl=no&_x_tr_hl=no"
+          - text: "Polski"
+            href: "https://sjonabok-github-io.translate.goog/?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl"
+          - text: "Svenska"
+            href: "https://sjonabok-github-io.translate.goog/?_x_tr_sl=en&_x_tr_tl=sv&_x_tr_hl=sv"
       - text: "Sites"
         menu:
           - text: "Sjónabók gallery"

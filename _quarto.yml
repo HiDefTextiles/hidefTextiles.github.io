@@ -75,7 +75,7 @@ website:
             href: meira/nytt-vidfangsefni.qmd
     right:
       # Machine translation through Google Translate's page proxy. The links
-      # point at the front page; _includes/machine-translate.html rewrites
+      # point at the front page; chrome/machine-translate.html rewrites
       # them to the page being read. No script is loaded from Google here:
       # the visitor leaves for translate.goog when they pick a language.
       # Replaced by the EU translator (WEB-T) if it is ever configured,
@@ -230,7 +230,7 @@ format:
             data-services="youtube" data-privacy-href="/meira/personuvernd.html">
       - file: _includes/consent.html
     include-after-body:
-      - _includes/machine-translate.html
+      - chrome/machine-translate.html
       - _includes/eu-translator.html
       - _includes/page-nav.html
     toc: true
