@@ -23,6 +23,10 @@ Hann virkar eins og borðinn á hi.is og notar sama opna hugbúnað,
     en þú leyfir YouTube, annaðhvort í borðanum eða með því að smella á **Já** eða **Alltaf** þar sem
     myndbandið á að vera.
 
+**Vélþýðing**: valmyndin **Translate** í hausnum vísar á Google Translate
+(`translate.goog`). Ekkert er sent til Google fyrr en þú velur tungumál. Þá sækir Google síðuna og
+þýðir hana, og um það gilda [skilmálar Google](https://policies.google.com/privacy).
+
 Leturgerðin Jost er hýst á vefnum sjálfum, svo ekkert er sótt frá Google Fonts.
 
 Valið er geymt í þínum eigin vafra og gildir fyrir þennan vef. Þú getur breytt því hvenær sem er
