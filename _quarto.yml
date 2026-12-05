@@ -74,11 +74,34 @@ website:
           - text: "Bæta við viðfangsefni"
             href: meira/nytt-vidfangsefni.qmd
     right:
-      # Replaced by the EU translator (WEB-T) when it is configured,
+      # Machine translation through Google Translate's page proxy. The links
+      # point at the front page; _includes/machine-translate.html rewrites
+      # them to the page being read. No script is loaded from Google here:
+      # the visitor leaves for translate.goog when they pick a language.
+      # Replaced by the EU translator (WEB-T) if it is ever configured,
       # see _includes/eu-translator.html
       - text: "Translate"
-        href: meira/thyding.qmd
         icon: translate
+        menu:
+          - text: "English"
+            href: "https://hideftextiles-github-io.translate.goog/?_x_tr_sl=is&_x_tr_tl=en&_x_tr_hl=en"
+          - text: "Deutsch"
+            href: "https://hideftextiles-github-io.translate.goog/?_x_tr_sl=is&_x_tr_tl=de&_x_tr_hl=de"
+          - text: "Français"
+            href: "https://hideftextiles-github-io.translate.goog/?_x_tr_sl=is&_x_tr_tl=fr&_x_tr_hl=fr"
+          - text: "Español"
+            href: "https://hideftextiles-github-io.translate.goog/?_x_tr_sl=is&_x_tr_tl=es&_x_tr_hl=es"
+          - text: "Polski"
+            href: "https://hideftextiles-github-io.translate.goog/?_x_tr_sl=is&_x_tr_tl=pl&_x_tr_hl=pl"
+          - text: "Dansk"
+            href: "https://hideftextiles-github-io.translate.goog/?_x_tr_sl=is&_x_tr_tl=da&_x_tr_hl=da"
+          - text: "Norsk"
+            href: "https://hideftextiles-github-io.translate.goog/?_x_tr_sl=is&_x_tr_tl=no&_x_tr_hl=no"
+          - text: "Svenska"
+            href: "https://hideftextiles-github-io.translate.goog/?_x_tr_sl=is&_x_tr_tl=sv&_x_tr_hl=sv"
+          - text: "---"
+          - text: "About translation"
+            href: meira/thyding.qmd
       # Same sites menu as on the Sjónabók sites (chrome/sites-menu.yml),
       # in Icelandic here
       - text: "Vefir"
@@ -205,6 +228,7 @@ format:
             data-services="youtube" data-privacy-href="/meira/personuvernd.html">
       - file: _includes/consent.html
     include-after-body:
+      - _includes/machine-translate.html
       - _includes/eu-translator.html
       - _includes/page-nav.html
     toc: true

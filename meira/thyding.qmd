@@ -9,14 +9,25 @@ toc: false
 ::: {lang="en"}
 This website is written in **Icelandic**.
 
-Machine translation into other languages will be offered here in the header through **WEB-T**, the European Commission's website translation tool, which uses the EU's eTranslation service. It is being set up.
+To read it in another language, open **Translate** in the header and pick a language. The page you
+are on opens machine translated by **Google Translate**, and links you follow from there stay
+translated. Machine translation can get technical terms and names wrong, so the Icelandic text is
+the reference.
 
-Until then, your browser's built-in page translation can be used.
+Picking a language takes you to Google's translation service (`translate.goog`), which fetches the
+page from this site and translates it. Nothing is sent to Google before you pick a language. See
+[Privacy (Icelandic)](personuvernd.qmd).
 
-- [About WEB-T (European Commission)](https://website-translation.language-tools.ec.europa.eu/solutions/universal-plugin_en)
-- [About eTranslation (European Commission)](https://commission.europa.eu/resources-partners/etranslation_en)
+Your browser's built-in page translation works as well.
+
+The European Commission's website translator,
+[WEB-T](https://website-translation.language-tools.ec.europa.eu/solutions/universal-plugin_en),
+based on [eTranslation](https://commission.europa.eu/resources-partners/etranslation_en), may
+replace Google Translate later. It needs a translation server run by the University, which is not
+in place.
 :::
 
 ---
 
-Þessi vefur er skrifaður á **íslensku**. Vélþýðing á önnur tungumál verður í boði hér í hausnum í gegnum **WEB-T**, vefþýðingartól framkvæmdastjórnar Evrópusambandsins sem byggir á eTranslation. Uppsetningin er í vinnslu.
+Þessi vefur er skrifaður á **íslensku**. Veldu **Translate** í hausnum og tungumál til að lesa
+síðuna í vélþýðingu Google Translate. Ekkert er sent til Google fyrr en tungumál er valið.
