@@ -1,5 +1,5 @@
 #!/bin/sh
-# Copy the shared look (HÍ theme, logos, cookie consent, Sites menu) from the
+# Copy the shared look (HÍ theme, logos, cookie consent, Translate and Sites menus) from the
 # HiDef textíll site into a Sjónabók site, so the header and footer stay in
 # sync. Run from the site's Quarto folder (the one with _quarto.yml):
 #   sh scripts/sync-chrome.sh            or   make sync-chrome
@@ -15,4 +15,5 @@ for f in styles/hi-site.scss styles/hidef.scss styles/hi-watermark.css \
   get "$f" "$f"
 done
 get chrome/sites-menu.yml _sites.yml
+get chrome/machine-translate.html machine-translate.html
 get chrome/sync-chrome.sh scripts/sync-chrome.sh

@@ -1,0 +1,35 @@
+<!--
+  Translate menu in the header (shared by the HiDef textíll and Sjónabók sites,
+  copied by chrome/sync-chrome.sh). Each language in the menu links to Google
+  Translate's page proxy (<site>.translate.goog); _quarto.yml gives the site's
+  front page as the link, and this script points it at the page being read,
+  keeping the anchor. The source language is the page's <html lang>.
+  Nothing is loaded from Google until the visitor picks a language.
+-->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var links = document.querySelectorAll('.navbar a[href*=".translate.goog/"]');
+  if (!links.length) return;
+  var here = window.location.hostname;
+  // sjonabok.github.io -> sjonabok-github-io.translate.goog (Google's rule:
+  // "-" becomes "--", "." becomes "-"). Already on the proxy: keep its host.
+  var host = /\.translate\.goog$/.test(here) ? here :
+    here.replace(/-/g, "--").replace(/\./g, "-") + ".translate.goog";
+  var source = (document.documentElement.lang || "auto").split("-")[0];
+  links.forEach(function (a) {
+    var lang = new URL(a.href).searchParams.get("_x_tr_tl");
+    if (!lang) return;
+    var url = new URL("https://" + host + window.location.pathname);
+    new URLSearchParams(window.location.search).forEach(function (v, k) {
+      if (k.indexOf("_x_tr_") !== 0) url.searchParams.set(k, v);
+    });
+    url.searchParams.set("_x_tr_sl", source);
+    url.searchParams.set("_x_tr_tl", lang);
+    url.searchParams.set("_x_tr_hl", lang);
+    url.hash = window.location.hash;
+    a.href = url.toString();
+    a.setAttribute("hreflang", lang);
+    a.setAttribute("rel", "nofollow");
+  });
+});
+</script>
